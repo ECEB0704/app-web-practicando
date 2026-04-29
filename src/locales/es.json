@@ -1,0 +1,13 @@
+﻿{
+  "toolbar": {
+    "title": "Tienda de Fans de Harry Potter"
+  },
+  "library": {
+    "title": "Libros de la Biblioteca",
+    "search_button": "Buscar Libros de Harry Potter"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 Harry Potter Fan Store, inc Todos los derechos reservados.",
+    "author": "Desarrollado por {name} ({code})"
+  }
+}
